@@ -1,0 +1,7 @@
+package_name: Geolocator
+name: Clone of Geolocator
+startup_form: Geolocator
+renamed: true
+runtime_options: {server_version: python2-sandbox}
+dependencies: []
+services: []
