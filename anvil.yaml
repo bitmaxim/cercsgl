@@ -1,7 +1,8 @@
 package_name: Geolocator
+db_schema: {}
 name: Clone of Geolocator
 startup_form: Geolocator
 renamed: true
-runtime_options: {server_version: python2-sandbox}
+runtime_options: {server_version: python2-sandbox, client_version: '2'}
 dependencies: []
 services: []
