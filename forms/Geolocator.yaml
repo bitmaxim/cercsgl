@@ -9,7 +9,12 @@ container:
       \ = this.data(\"geoWatch\");\n      if (watchId) {\n        navigator.geolocation.clearWatch(watchId);\n\
       \      }\n    }\n  };\n</script>"}
   event_bindings: {show: form_show, hide: form_hide}
-components: []
+  data_bindings: []
+components:
+- type: TextBox
+  properties: {}
+  name: text_box_1
+  layout_properties: {slot: default}
 custom_component: true
 events:
 - {name: update_location, default_event: true, description: When the user's location is updated}
