@@ -4,9 +4,9 @@ services:
   client_config: {}
   server_config: {}
 package_name: Geolocator
-name: Clone of Geolocator
+name: Geolocator
 runtime_options: {server_version: python3-full, client_version: '2', server_spec: null}
-metadata: {}
+metadata: {title: Geolocator, description: Used on other forms to determine GPS location of device running the app.}
 startup_form: Geolocator
 db_schema: {}
 renamed: true
