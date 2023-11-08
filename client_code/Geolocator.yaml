@@ -10,11 +10,7 @@ container:
       \      }\n    }\n  };\n</script>"}
   event_bindings: {show: form_show, hide: form_hide}
   data_bindings: []
-components:
-- type: TextBox
-  properties: {}
-  name: text_box_1
-  layout_properties: {slot: default}
+components: []
 custom_component: true
 events:
 - {name: update_location, default_event: true, description: When the user's location is updated}
