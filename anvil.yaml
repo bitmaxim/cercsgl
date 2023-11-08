@@ -5,7 +5,7 @@ services:
   server_config: {}
 package_name: Geolocator
 name: Geolocator
-runtime_options: {server_version: python3-full, client_version: '2', server_spec: null,
+runtime_options: {server_version: python3-full, client_version: '3', server_spec: null,
   version: 2}
 metadata: {title: Geolocator, description: Used on other forms to determine GPS location of device running the app.}
 startup_form: Geolocator
