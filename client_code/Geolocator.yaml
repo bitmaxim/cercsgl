@@ -4,10 +4,13 @@ container:
       \ {\n      var form = this; // The jQuery element representing this Form\n \
       \     if (\"geolocation\" in navigator) {\n        var watchId = navigator.geolocation.watchPosition(function(position)\
       \ {\n          anvil.call(form, 'update_position', position.coords.latitude,\
-      \ position.coords.longitude);\n        });\n        this.data(\"geoWatch\",\
-      \ watchId);\n      }\n    },\n    stopPolling: function() {\n      var watchId\
-      \ = this.data(\"geoWatch\");\n      if (watchId) {\n        navigator.geolocation.clearWatch(watchId);\n\
-      \      }\n    }\n  };\n</script>"}
+      \ position.coords.longitude);\n        },\n        function(error) {\n     \
+      \     anvil.call(form, \"update_position', \"error -- \", error);\n        }\n\
+      \                                                          function\n      \
+      \  }));\n        this.data(\"geoWatch\", watchId);\n      }\n    },\n    stopPolling:\
+      \ function() {\n      var watchId = this.data(\"geoWatch\");\n      if (watchId)\
+      \ {\n        navigator.geolocation.clearWatch(watchId);\n      }\n    }\n  };\n\
+      </script>"}
   event_bindings: {show: form_show, hide: form_hide}
   data_bindings: []
 components: []
