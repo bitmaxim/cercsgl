@@ -1,8 +1,9 @@
 unique_ids:
-  forms:
-    Geolocator: DBVURUUBZ3NAJWLUBFDVZCBYQPUFUSPL
-  modules: {}
-  server_modules: {}
   assets:
     standard-page.html: ZPVXRISOYGQFIBI7RWU6O2ZMJ4LUKFC5
     theme.css: T6TCKZR5V4RZUANTHW3TP7PO74O23I6D
+  forms:
+    Geolocator: DBVURUUBZ3NAJWLUBFDVZCBYQPUFUSPL
+  modules: {}
+  scripts: {}
+  server_modules: {}

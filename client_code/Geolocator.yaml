@@ -1,20 +1,10 @@
-container:
-  type: HtmlTemplate
-  properties: {html: "<script>\n  var geolocator = {\n    startPolling: function()\
-      \ {\n      var form = this; // The jQuery element representing this Form\n \
-      \     if (\"geolocation\" in navigator) {\n        var watchId = navigator.geolocation.watchPosition(\n\
-      \          function(position) {\n            anvil.call(form, 'update_position',\
-      \ position.coords.latitude, position.coords.longitude);\n          },\n    \
-      \      function(error) {\n            anvil.call(form, 'update_position', \"\
-      error -- \", error);\n          },\n          geolocationOptions = {\n     \
-      \       enableHighAccuracy: true,\n            maximumAge: 1000,\n         \
-      \   timeout: 5000\n          }\n        )          \n      };\n      this.data(\"\
-      geoWatch\", watchId);\n    },\n    stopPolling: function() {\n      var watchId\
-      \ = this.data(\"geoWatch\");\n      if (watchId) {\n        navigator.geolocation.clearWatch(watchId);\n\
-      \      }\n    }\n  };\n</script>"}
-  event_bindings: {show: form_show, hide: form_hide}
-  data_bindings: []
 components: []
+container:
+  data_bindings: []
+  event_bindings: {hide: form_hide, show: form_show}
+  properties:
+    html: "<script>\n  var geolocator = {\n    startPolling: function() {\n      var form = this; // The jQuery element representing this Form\n      if (\"geolocation\" in navigator) {\n        var watchId = navigator.geolocation.watchPosition(\n          function(position) {\n            anvil.call(form, 'update_position', position.coords.latitude, position.coords.longitude);\n          },\n          function(error) {\n            anvil.call(form, 'update_position', \"error -- \", error);\n          },\n          geolocationOptions = {\n            enableHighAccuracy: true,\n            maximumAge: 1000,\n            timeout: 5000\n          }\n        )          \n      };\n      this.data(\"geoWatch\", watchId);\n    },\n    stopPolling: function() {\n      var watchId = this.data(\"geoWatch\");\n      if (watchId) {\n        navigator.geolocation.clearWatch(watchId);\n      }\n    }\n  };\n</script>"
+  type: HtmlTemplate
 custom_component: true
 events:
-- {name: update_location, default_event: true, description: When the user's location is updated}
+- {default_event: true, description: When the user's location is updated, name: update_location}

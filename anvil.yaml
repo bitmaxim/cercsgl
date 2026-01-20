@@ -1,15 +1,18 @@
-dependencies: []
-services:
-- source: /runtime/services/tables.yml
-  client_config: {}
-  server_config: {}
-package_name: CERCSGL
-name: CERCSGL
-runtime_options: {server_version: python3-full, client_version: '3', server_spec: null,
-  version: 2}
-metadata: {title: CERCSGL, description: Used on other forms to determine GPS location of device running the app.}
-startup_form: Geolocator
-native_deps: {head_html: "\n<style>\n  .anvil-panel-section-container { padding: 0\
-    \ 15px; }\n</style>\n"}
 db_schema: {}
+dependencies: []
+metadata: {description: Used on other forms to determine GPS location of device running the app., title: CERCSGL}
+name: CERCSGL
+native_deps:
+  head_html: |2
+
+    <style>
+      .anvil-panel-section-container { padding: 0 15px; }
+    </style>
+package_name: CERCSGL
 renamed: true
+runtime_options: {client_version: '3', server_spec: null, server_version: python3-full, version: 2}
+services:
+- client_config: {}
+  server_config: {}
+  source: /runtime/services/tables.yml
+startup_form: Geolocator
